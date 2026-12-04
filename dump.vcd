@@ -1,0 +1,37 @@
+$date
+	Thu Dec  3 17:35:49 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module test $end
+$var reg 4 ! test [3:0] $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 !
+$end
+#18000
+b10 !
+#44000
+b11 !
+#64000
+b100 !
+#84000
+b101 !
+#214000
+b110 !
+#232000
+b111 !
+#252000
+b1000 !
+#302000
+b1001 !
+#312000
