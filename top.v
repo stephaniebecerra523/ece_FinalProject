@@ -17,6 +17,7 @@ wire [5:0] load_value = sw[15:10];
 
 wire [5:0] stopwatch_cnt;
 wire [5:0] timer_cnt;
+wire [5:0] count;
 
 /******** DO NOT MODIFY ********/
 wire clk_1Hz;
